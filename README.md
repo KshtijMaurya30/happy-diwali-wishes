@@ -89,7 +89,7 @@ Made with 💜 by Kshitij
 
 ## 🌐 Live Demo
 
-[View Live Website](YOUR-LIVE-DEMO-LINK)
+[View Live Website](https://happy-diwali-wishes-o2nk.netlify.app/)
 
 ## 🎯 Project Objective
 
@@ -110,7 +110,7 @@ It demonstrates how HTML, CSS, and JavaScript can be combined to create an attra
 
 **Kshitij Maurya**
 
-- GitHub: [Your GitHub Profile](YOUR-GITHUB-PROFILE-LINK)
+- GitHub: [Your GitHub Profile](https://github.com/KshtijMaurya30/happy-diwali-wishes)
 
 ## ❤️ Acknowledgements
 
