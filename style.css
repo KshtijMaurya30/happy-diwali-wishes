@@ -11,7 +11,7 @@ body {
 .hero-section {
   /* min-height: 100vh; */
   background-color: #F99501;
-  background-image: url(/diwali-wishes/images/orange-backdrop.png);
+  background-image: url(/images/orange-backdrop.png);
   background-size: cover;
   background-repeat: no-repeat;
 }
